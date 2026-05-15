@@ -1,0 +1,6 @@
+{
+  "name": "AGE - Adaptive Growth Engine",
+  "description": "An autonomous AI growth infrastructure operating beneath modern acquisition systems. A premium futuristic SaaS landing page.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
